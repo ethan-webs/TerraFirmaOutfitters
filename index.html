@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TerraFirma Outfitters - Engineered for the Extremes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <span class="warranty-text">
+                        <i class="fas fa-shield-alt me-2"></i>
+                        Lifetime Warranty on All Gear
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="fas fa-mountain me-2"></i>
+                    <span class="brand-text">TerraFirma Outfitters</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#gear">Gear</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#apparel">Apparel</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#expeditions">Expeditions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#stories">Stories</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <h1 class="hero-title">Engineered for the Extremes</h1>
+                        <p class="hero-subtitle">Professional-grade outdoor gear and apparel built to withstand the harshest conditions on Earth</p>
+                        <button class="btn btn-primary btn-lg cta-button" onclick="startGearFinder()">
+                            <i class="fas fa-compass me-2"></i>
+                            Find Your Gear
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gear Finder Quiz -->
+    <section id="gear-finder" class="gear-finder-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="quiz-container">
+                        <h2 class="section-title text-center mb-5">Gear Finder Quiz</h2>
+                        <div id="quiz-progress" class="quiz-progress mb-4">
+                            <div class="progress">
+                                <div class="progress-bar" role="progressbar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div id="quiz-content">
+                            <!-- Quiz content will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Deep Dive -->
+    <section id="technology" class="technology-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Technology Deep Dive</h2>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="tech-card">
+                        <div class="tech-image">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <h4>StormShield Fabric</h4>
+                        <p>Our proprietary 3-layer membrane technology provides 20,000mm waterproof rating while maintaining breathability. Tested in hurricane-force winds.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="tech-card">
+                        <div class="tech-image">
+                            <i class="fas fa-thermometer-half"></i>
+                        </div>
+                        <h4>ThermoCore Insulation</h4>
+                        <p>Advanced synthetic insulation that maintains warmth even when wet. 40% more efficient than traditional down in extreme conditions.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="tech-card">
+                        <div class="tech-image">
+                            <i class="fas fa-hammer"></i>
+                        </div>
+                        <h4>Reinforced Construction</h4>
+                        <p>Double-stitched seams with reinforced stress points. Every piece is field-tested by our expedition teams before production.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expedition Stories -->
+    <section id="stories" class="stories-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Expedition Stories</h2>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="story-card">
+                        <div class="story-image">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <div class="story-content">
+                            <h4>Everest Base Camp</h4>
+                            <p class="story-meta">Field Tester: Sarah Chen | Duration: 45 days</p>
+                            <p>Testing our StormShield jackets in -40°F conditions. The gear performed flawlessly through blizzards and high-altitude storms.</p>
+                            <a href="#" class="read-more">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="story-card">
+                        <div class="story-image">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <div class="story-content">
+                            <h4>Amazon Rainforest</h4>
+                            <p class="story-meta">Field Tester: Marcus Rodriguez | Duration: 30 days</p>
+                            <p>Our moisture-wicking base layers kept our team dry through 100% humidity and constant rainfall in the world's most challenging environment.</p>
+                            <a href="#" class="read-more">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="story-card">
+                        <div class="story-image">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <div class="story-content">
+                            <h4>Antarctic Expedition</h4>
+                            <p class="story-meta">Field Tester: Dr. James Wilson | Duration: 60 days</p>
+                            <p>Our ThermoCore insulation system proved essential during the polar night, maintaining core temperature in -60°F conditions.</p>
+                            <a href="#" class="read-more">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">What the Experts Say</h2>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"TerraFirma gear has never let me down in 15 years of guiding. When your life depends on your equipment, you need gear that's built to last."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <h5>Mike Thompson</h5>
+                            <p>Certified Mountain Guide, AMGA</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"As a park ranger, I've seen every brand of outdoor gear. TerraFirma's attention to detail and durability is unmatched in the industry."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <h5>Jennifer Walsh</h5>
+                            <p>Senior Park Ranger, Yosemite</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"I've taken TerraFirma gear to the most remote corners of the world. It's the only brand I trust for life-or-death situations."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <h5>Alex Rivera</h5>
+                            <p>Expedition Leader, National Geographic</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 mb-4">
+                    <h5>Gear Care</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Care Instructions</a></li>
+                        <li><a href="#">Repair Services</a></li>
+                        <li><a href="#">Warranty Claims</a></li>
+                        <li><a href="#">Gear Maintenance</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Expeditions</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Guided Trips</a></li>
+                        <li><a href="#">Field Testing</a></li>
+                        <li><a href="#">Expedition Reports</a></li>
+                        <li><a href="#">Join Our Team</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Sustainability</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Environmental Report</a></li>
+                        <li><a href="#">Carbon Neutral</a></li>
+                        <li><a href="#">Recycling Program</a></li>
+                        <li><a href="#">Ethical Sourcing</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Contact</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Customer Service</a></li>
+                        <li><a href="#">Store Locator</a></li>
+                        <li><a href="#">Bulk Orders</a></li>
+                        <li><a href="#">Media Inquiries</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>&copy; 2025 TerraFirma Outfitters. Developed by <a href="https://rivertheme.com/" target="_blank" class="copyright-link">RiverTheme</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
